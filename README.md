@@ -61,9 +61,9 @@ return coalescer.compute(symbol, () -> db.fetchQuote(symbol));
 Maven dependency:
 ```xml
 <dependency>
-    <groupId>io.github.gajjela521</groupId>
+    <groupId>io.github.coalescex</groupId>
     <artifactId>coalescex</artifactId>
-    <version>1.2.0</version>
+    <version>1.3.0</version>
 </dependency>
 ```
 
@@ -105,7 +105,7 @@ No `synchronized`, no locks, no carrier-thread pinning. Built for Java 21+ Virtu
 
 ## CoalesceX Library
 
-[github.com/gajjela521/CoalesceX](https://github.com/gajjela521/CoalesceX) · [Maven Central](https://central.sonatype.com/artifact/io.github.gajjela521/coalescex)
+[github.com/gajjela521/CoalesceX](https://github.com/gajjela521/CoalesceX) · [Maven Central](https://central.sonatype.com/artifact/io.github.coalescex/coalescex)
 
 ---
 

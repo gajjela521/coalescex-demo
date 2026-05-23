@@ -1,6 +1,6 @@
 package io.coalescex.demo.service;
 
-import com.github.gajjela521.coalescex.RequestCoalescer;
+import io.coalescex.RequestCoalescer;
 import io.coalescex.demo.model.Quote;
 import org.springframework.stereotype.Service;
 
